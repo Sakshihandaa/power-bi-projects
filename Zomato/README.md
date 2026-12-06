@@ -6,16 +6,6 @@ An interactive, multi-page Power BI solution analyzing **986.6M in total sales**
 
 ---
 
-## 🔗 View / Download Power BI Project
-
-The complete interactive Power BI dashboard is available here:
-
-👉 **[Click here to view/download the Zomato Power BI Project](https://drive.google.com/file/d/1y8g48lMlnAFu4KfcG4u0MhK7Q2lQnUtQ/view?usp=drive_link)**
-
-Download the `.pbix` file and open it using **Microsoft Power BI Desktop** to explore all dashboard pages, interactive filters, and visualizations.
-
----
-
 ## 📊 Core Business KPIs
 
 * **Total Sales Revenue:** 986.6M
